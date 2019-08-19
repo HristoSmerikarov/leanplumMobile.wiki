@@ -26,13 +26,13 @@ If they're installed skip following:
 
 ### Emulator preparation
 1. Add virtual devices from Android Studio, follow steps on screenshot
-![](https://imgur.com/dX7Z6aZ)
+![](https://i.imgur.com/dX7Z6aZ.png)
 
 2. Download system image - in this case device is Pixel 2XL, system image is Android v9 Pie
-![](https://imgur.com/cDkus07)
+![](https://i.imgur.com/cDkus07.png)
 
 3. Start the emulator and wait for it to load
-![](https://imgur.com/i5l4S0l)
+![](https://i.imgur.com/i5l4S0l.png)
 
 4. Install Rondo app on the emulator - drag and drop apk file from resources folder on to the emulator window
-![](https://imgur.com/uFsyYgV)
+![](https://i.imgur.com/uFsyYgV.png)
