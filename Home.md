@@ -13,7 +13,26 @@ Steps to run automated tests for:
 3. Setup environmental variables - [guide](http://www.automationtestinghub.com/setup-android-environment-variables/)
 
 ### Appium service
-1. 
+1. Check, if node.js is installed on your system: `node --version` and `npm --version`
+If they're installed skip following:
+* [Download node.js windows installer](https://nodejs.org/en/download/)
+* Install install node.js & npm - most likely it'll be Next-Next-Finish setup
+* Verify installation in new cmd prompt: `node --version`, `npm --version`, `where node`, `where npm`
+2. Install appium with npm: `npm install -g appium`
+3. Verify appium is installed: `appium -v` and `where appium`
 
-### Appium - desktop client - can be used for debugging and manual tasks
+### Appium - desktop client - can be used for debugging and manual tasks - good to have
 1. [Download](https://github.com/appium/appium-desktop/releases/tag/v1.13.0) and install Appium desktop client - [guide](http://www.automationtestinghub.com/appium-desktop)
+
+### Emulator preparation
+1. Add virtual devices from Android Studio, follow steps on screenshot
+![](https://imgur.com/dX7Z6aZ)
+
+2. Download system image - in this case device is Pixel 2XL, system image is Android v9 Pie
+![](https://imgur.com/cDkus07)
+
+3. Start the emulator and wait for it to load
+![](https://imgur.com/i5l4S0l)
+
+4. Install Rondo app on the emulator - drag and drop apk file from resources folder on to the emulator window
+![](https://imgur.com/uFsyYgV)
