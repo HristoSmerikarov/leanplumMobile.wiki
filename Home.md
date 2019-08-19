@@ -36,3 +36,6 @@ If they're installed skip following:
 
 4. Install Rondo app on the emulator - drag and drop apk file from resources folder on to the emulator window
 ![](https://i.imgur.com/uFsyYgV.png)
+
+## Run tests
+Choose a test to run, then as a run configuration add - -Dos=android -DdeviceType=emulator
