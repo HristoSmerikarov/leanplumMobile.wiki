@@ -38,4 +38,4 @@ If they're installed skip following:
 ![](https://i.imgur.com/uFsyYgV.png)
 
 ## Run tests
-Choose a test to run, then as a run configuration add - -Dos=android -DdeviceType=emulator
+Choose a test to run from src/test/java/com/leanplum/tests
