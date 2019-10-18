@@ -64,18 +64,18 @@ Steps to run automated tests for:
 1. Install Carthage -> `brew install Carthage` in terminal
 
 ### Initialize WebDriverAgent project
-1. Navigate to /Applications/Appium.app/Contents/Resources/app/node_modules/appium/node_modules/appium-xcuitest-driver/WebDriverAgent via terminal
+1. Navigate to /Applications/Appium.app/Contents/Resources/app/node_modules/appium/node_modules/appium-webdriveragent via terminal
 2. Run `mkdir -p Resources/WebDriverAgent.bundle`, then `./Scripts/bootstrap.sh -d`
 
 ### Open WebDriverAgent.xcodeproj in Xcode
-1. Navigate to /Applications/Appium.app/Contents/Resources/app/node_modules/appium/node_modules/appium-xcuitest-driver/WebDriverAgent via Finder and open WebDriverAgent.xcodeproj in Xcode
+1. Navigate to /Applications/Appium.app/Contents/Resources/app/node_modules/appium/node_modules/appium-webdriveragent via Finder and open WebDriverAgent.xcodeproj in Xcode
+
+### Connect physical device to the MAC
+1. Try Clean - Build - Run the IntegrationApp from XCode and it should run the IntegrationApp on the device
 
 ### Setup WebDriverAgentLib and WebDriverAgentRunner
 1. For WebDriverAgentLib and WebDriverAgentRunner targets, go to general tab and select "Automatically manage signing", and then select your Development Team 
 2. Clean - Build - Run for both projects
-
-### Connect physical device to the MAC
-1. Try Clean - Build - Run the IntegrationApp from XCode and it should run the IntegrationApp on the device
 
 ### Check device UDID
 1. Run `xcrun instruments -s devices` in terminal - get the UDID of the physical device
