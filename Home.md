@@ -80,3 +80,8 @@ Steps to run automated tests for:
 ### Check device UDID
 1. Run `xcrun instruments -s devices` in terminal - get the UDID of the physical device
 ![](https://i.imgur.com/bYihqSz.png)
+
+### Setup properties file
+1. Find ios_phones.properties file in java Mobile Automation project
+2. Replace the UDID your device
+![](https://i.imgur.com/wushkfe.png) 
