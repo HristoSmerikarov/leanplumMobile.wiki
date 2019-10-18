@@ -71,12 +71,17 @@ Steps to run automated tests for:
 1. Navigate to /Applications/Appium.app/Contents/Resources/app/node_modules/appium/node_modules/appium-webdriveragent via Finder and open WebDriverAgent.xcodeproj in Xcode
 
 ### Connect physical device to the MAC
-1. Try Clean - Build - Run the IntegrationApp from XCode and it should run the IntegrationApp on the device
-2. This should run the IntegrationApp from the WebDriverAgent.xcodeproj - if IntegrationApp is not able to run, issues must be resolved before trying to run Rondo-iOS automation
+1. Connect a physical device to the MAC
+2. It should be visible in XCode
+![](https://i.imgur.com/43wpd9T.png)
+3. Try Clean - Build - Run the IntegrationApp from XCode and it should run the IntegrationApp on the device
+![](https://i.imgur.com/J4IWFGN.png)
+4. This should run the IntegrationApp from the WebDriverAgent.xcodeproj - if IntegrationApp is not able to run, issues must be resolved before trying to run Rondo-iOS automation
 
 ### Setup WebDriverAgentLib and WebDriverAgentRunner
-1. For WebDriverAgentLib and WebDriverAgentRunner targets, go to general tab and select "Automatically manage signing", and then select your Development Team 
-2. Clean - Build - Run for both projects
+1. For WebDriverAgentLib and WebDriverAgentRunner targets, go to general tab and select "Automatically manage signing", and then select your Development Team
+2. Clean - Build - Run for _**both **_projects
+![](https://i.imgur.com/czEyJM0.png)
 
 ### Check device UDID
 1. Run `xcrun instruments -s devices` in terminal - get the UDID of the physical device
