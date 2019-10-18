@@ -85,3 +85,11 @@ Steps to run automated tests for:
 1. Find ios_phones.properties file in java Mobile Automation project
 2. Replace the UDID your device
 ![](https://i.imgur.com/wushkfe.png) 
+3. Change platformVersion to the corresponding device version
+4. Change deviceName to the corresponding device name
+
+### Rondo-iOS
+1. Make sure Rondo-iOS is installed on the device
+
+## Run tests
+Choose a test to run from src/test/java/com/leanplum/tests
