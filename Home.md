@@ -47,6 +47,14 @@ Steps to run automated tests for:
 1. Java - install Java SDK 8.0 and above
 2. Environment setup for MAC - [Guide](https://docs.oracle.com/javase/10/install/installation-jdk-and-jre-macos.htm)
 
+### Install Homebrew
+https://brew.sh/
+Run `/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"` in the terminal
+
+### Install node js and npm
+Run `brew install node` in terminal
+
+
 ### Appium - desktop client - above v1.15 - can be used for debugging and manual tasks
 1. [Download](https://github.com/appium/appium-desktop/releases/tag/v1.13.0) and install Appium desktop client - [guide](http://www.automationtestinghub.com/appium-desktop)
 
