@@ -79,4 +79,4 @@ Steps to run automated tests for:
 
 ### Check device UDID
 1. Run `xcrun instruments -s devices` in terminal - get the UDID of the physical device
-![](https://imgur.com/bYihqSz)
+![](https://i.imgur.com/bYihqSz.png)
