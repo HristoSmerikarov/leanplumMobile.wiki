@@ -1,7 +1,7 @@
 Welcome to the leanplumMobile wiki!
 
 Steps to run automated tests for:
-## Android
+## Android on Windows
 
 ### Java
 1. Java - install Java SDK 8.0 and above
@@ -39,3 +39,44 @@ If they're installed skip following:
 
 ## Run tests
 Choose a test to run from src/test/java/com/leanplum/tests
+
+Steps to run automated tests for:
+## iOS on MAC
+
+### Java
+1. Java - install Java SDK 8.0 and above
+2. Environment setup for MAC - [Guide](https://docs.oracle.com/javase/10/install/installation-jdk-and-jre-macos.htm)
+
+### Appium - desktop client - above v1.15 - can be used for debugging and manual tasks
+1. [Download](https://github.com/appium/appium-desktop/releases/tag/v1.13.0) and install Appium desktop client - [guide](http://www.automationtestinghub.com/appium-desktop)
+
+### XCode - above v11
+1. Download from App Store
+
+### XCode command lines
+1. In terminal `xcode-select --install`
+
+### Add account in XCode
+1. Go to Xcode -> preferences -> account
+2. Add Apple ID
+
+### Carthage
+1. Install Carthage -> `brew install Carthage` in terminal
+
+### Initialize WebDriverAgent project
+1. Navigate to /Applications/Appium.app/Contents/Resources/app/node_modules/appium/node_modules/appium-xcuitest-driver/WebDriverAgent via terminal
+2. Run `mkdir -p Resources/WebDriverAgent.bundle`, then `./Scripts/bootstrap.sh -d`
+
+### Open WebDriverAgent.xcodeproj in Xcode
+1. Navigate to /Applications/Appium.app/Contents/Resources/app/node_modules/appium/node_modules/appium-xcuitest-driver/WebDriverAgent via Finder and open WebDriverAgent.xcodeproj in Xcode
+
+### Setup WebDriverAgentLib and WebDriverAgentRunner
+1. For WebDriverAgentLib and WebDriverAgentRunner targets, go to general tab and select "Automatically manage signing", and then select your Development Team 
+2. Clean - Build - Run for both projects
+
+### Connect physical device to the MAC
+1. Try Clean - Build - Run the IntegrationApp from XCode and it should run the IntegrationApp on the device
+
+### Check device UDID
+1. Run `xcrun instruments -s devices` in terminal - get the UDID of the physical device
+![](https://imgur.com/bYihqSz)
