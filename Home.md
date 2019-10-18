@@ -72,6 +72,7 @@ Steps to run automated tests for:
 
 ### Connect physical device to the MAC
 1. Try Clean - Build - Run the IntegrationApp from XCode and it should run the IntegrationApp on the device
+2. This should run the IntegrationApp from the WebDriverAgent.xcodeproj - if IntegrationApp is not able to run, issues must be resolved before trying to run Rondo-iOS automation
 
 ### Setup WebDriverAgentLib and WebDriverAgentRunner
 1. For WebDriverAgentLib and WebDriverAgentRunner targets, go to general tab and select "Automatically manage signing", and then select your Development Team 
