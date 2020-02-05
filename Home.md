@@ -51,49 +51,10 @@ This will run tests on Rondo QA Automation app on Production environment
 
 ### Examples:
 1/ This will run following test classes on one device
-
-`<?xml version="1.0" encoding="UTF-8"?>
-<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd" >
-<suite name="Mobile Tests" verbose="3" parallel="tests"
-	thread-count="2">
-	<test name="Google Pixel 2XL">
-		<parameter name="id" value="Device one" />
-		<classes>
-			<class name="com.leanplum.tests.AppInboxTest" />
-			<class name="com.leanplum.tests.InAppTemplateTest" />
-			<class name="com.leanplum.tests.InAppTriggersTest" />
-			<class name="com.leanplum.tests.InAppActionsTest" />
-			<class name="com.leanplum.tests.PushNotificationTest" />
-			<class name="com.leanplum.tests.AndroidPushNotificationTest" />
-		</classes>
-	</test>
-</suite>`
+![](https://i.imgur.com/FHDXPCg.png)
 
 2/ This will run different test classes on multiple devices
-
-`<?xml version="1.0" encoding="UTF-8"?>
-<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd" >
-<suite name="Mobile Tests" verbose="3" parallel="tests"
-	thread-count="2">
-	<test name="Google Pixel 2XL">
-		<parameter name="id" value="Google Pixel 2XL" />
-		<classes>
-			<class name="com.leanplum.tests.AppInboxTest" />
-			<class name="com.leanplum.tests.InAppTemplateTest" />
-			<class name="com.leanplum.tests.InAppTriggersTest" />
-			<class name="com.leanplum.tests.InAppActionsTest" />
-			<class name="com.leanplum.tests.PushNotificationTest" />
-			<class name="com.leanplum.tests.AndroidPushNotificationTest" />
-		</classes>
-	</test>
-	<test name="Samsung A5">
-		<parameter name="id" value="Samsung A5" />
-		<classes>
-			<class name="com.leanplum.tests.InAppActionsTest" />
-			<class name="com.leanplum.tests.AppInboxTest" />
-		</classes>
-	</test>
-</suite>`
+![](https://i.imgur.com/cRFWMar.png)
 
 Important: Parameter "id" should be different for each test run in order to present the report correctly
 
@@ -106,6 +67,8 @@ To generate Allure report, go to folder /target and run 'allure serve allure-res
 Example:
 ![](https://i.imgur.com/VDaHv38.png)
 
+
+***
 
 Steps to run automated tests for:
 ## iOS on MAC
