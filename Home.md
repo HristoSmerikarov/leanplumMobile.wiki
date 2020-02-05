@@ -43,6 +43,11 @@ If they're installed skip following:
 1. Choose an android test suite from /suites folder
 2. Modify included tests, if needed
 3. Add more devices, if needed
+4. Running tests on specific environment and application needs specific "Run configurations"
+
+Example:
+-Denvironment="api.leanplum.com" -Dapplication="Rondo QA Automation"
+This will run tests on Rondo QA Automation app on Production environment
 
 ### Examples:
 1/ This will run following test classes on one device
