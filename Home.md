@@ -99,7 +99,7 @@ For local report use command: allure serve allure-results_YYYY_MM_DD_HH_MM_SS_MS
 To generate Allure report, go to folder /target and run 'allure serve allure-results_YYYY_MM_DD_HH_MM_SS_MS' in command prompt.
 
 Example:
-![](https://imgur.com/VDaHv38)
+![](https://imgur.com/a/KUhDwel)
 
 
 Steps to run automated tests for:
