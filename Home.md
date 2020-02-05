@@ -51,8 +51,7 @@ This will run tests on Rondo QA Automation app on Production environment
 
 ### Examples:
 1/ This will run following test classes on one device
-
-<?xml version="1.0" encoding="UTF-8"?>
+`<?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd" >
 <suite name="Mobile Tests" verbose="3" parallel="tests"
 	thread-count="2">
@@ -67,11 +66,11 @@ This will run tests on Rondo QA Automation app on Production environment
 			<class name="com.leanplum.tests.AndroidPushNotificationTest" />
 		</classes>
 	</test>
-</suite>
+</suite>`
 
 2/ This will run different test classes on multiple devices
 
-<?xml version="1.0" encoding="UTF-8"?>
+`<?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd" >
 <suite name="Mobile Tests" verbose="3" parallel="tests"
 	thread-count="2">
@@ -93,7 +92,7 @@ This will run tests on Rondo QA Automation app on Production environment
 			<class name="com.leanplum.tests.AppInboxTest" />
 		</classes>
 	</test>
-</suite>
+</suite>`
 
 Important: Parameter "id" should be different for each test run in order to present the report correctly
 
