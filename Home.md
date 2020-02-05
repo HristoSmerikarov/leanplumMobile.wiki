@@ -24,6 +24,8 @@ If they're installed skip following:
 ### Appium - desktop client - can be used for debugging and manual tasks - good to have
 1. [Download](https://github.com/appium/appium-desktop/releases/tag/v1.13.0) and install Appium desktop client - [guide](http://www.automationtestinghub.com/appium-desktop)
 
+## Either use physical device - connected with USB to your PC or use Emulator
+
 ### Emulator preparation
 1. Add virtual devices from Android Studio, follow steps on screenshot
 ![](https://i.imgur.com/dX7Z6aZ.png)
@@ -38,7 +40,67 @@ If they're installed skip following:
 ![](https://i.imgur.com/uFsyYgV.png)
 
 ## Run tests
-Choose a test to run from src/test/java/com/leanplum/tests
+1. Choose an android test suite from /suites folder
+2. Modify included tests, if needed
+3. Add more devices, if needed
+
+###Examples:
+1/ This will run following test classes on one device
+
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd" >
+<suite name="Mobile Tests" verbose="3" parallel="tests"
+	thread-count="2">
+	<test name="Google Pixel 2XL">
+		<parameter name="id" value="Device one" />
+		<classes>
+			<class name="com.leanplum.tests.AppInboxTest" />
+			<class name="com.leanplum.tests.InAppTemplateTest" />
+			<class name="com.leanplum.tests.InAppTriggersTest" />
+			<class name="com.leanplum.tests.InAppActionsTest" />
+			<class name="com.leanplum.tests.PushNotificationTest" />
+			<class name="com.leanplum.tests.AndroidPushNotificationTest" />
+		</classes>
+	</test>
+</suite>
+
+2/ This will run different test classes on multiple devices
+
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd" >
+<suite name="Mobile Tests" verbose="3" parallel="tests"
+	thread-count="2">
+	<test name="Google Pixel 2XL">
+		<parameter name="id" value="Google Pixel 2XL" />
+		<classes>
+			<class name="com.leanplum.tests.AppInboxTest" />
+			<class name="com.leanplum.tests.InAppTemplateTest" />
+			<class name="com.leanplum.tests.InAppTriggersTest" />
+			<class name="com.leanplum.tests.InAppActionsTest" />
+			<class name="com.leanplum.tests.PushNotificationTest" />
+			<class name="com.leanplum.tests.AndroidPushNotificationTest" />
+		</classes>
+	</test>
+	<test name="Samsung A5">
+		<parameter name="id" value="Samsung A5" />
+		<classes>
+			<class name="com.leanplum.tests.InAppActionsTest" />
+			<class name="com.leanplum.tests.AppInboxTest" />
+		</classes>
+	</test>
+</suite>
+
+Important: Parameter "id" should be different for each test run in order to present the report correctly
+
+### Reporting
+After tests are done similar message will appear in the IDE:
+For local report use command: allure serve allure-results_YYYY_MM_DD_HH_MM_SS_MS
+
+To generate Allure report, go to folder /target and run 'allure serve allure-results_YYYY_MM_DD_HH_MM_SS_MS' in command prompt.
+
+Example:
+![](https://imgur.com/VDaHv38)
+
 
 Steps to run automated tests for:
 ## iOS on MAC
