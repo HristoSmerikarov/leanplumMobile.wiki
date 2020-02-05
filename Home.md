@@ -44,7 +44,7 @@ If they're installed skip following:
 2. Modify included tests, if needed
 3. Add more devices, if needed
 
-###Examples:
+### Examples:
 1/ This will run following test classes on one device
 
 <?xml version="1.0" encoding="UTF-8"?>
