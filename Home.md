@@ -39,33 +39,6 @@ If they're installed skip following:
 4. Install Rondo app on the emulator - drag and drop apk file from resources folder on to the emulator window
 ![](https://i.imgur.com/uFsyYgV.png)
 
-## Run tests
-1. Choose an android test suite from /suites folder
-2. Modify included tests, if needed
-3. Add more devices, if needed
-4. Running tests on specific environment and application needs specific "Run configurations"
-
-Example:
--Denvironment="api.leanplum.com" -Dapplication="Rondo QA Automation"
-This will run tests on Rondo QA Automation app on Production environment
-
-### Examples:
-1/ This will run following test classes on one device
-![](https://i.imgur.com/FHDXPCg.png)
-
-2/ This will run different test classes on multiple devices
-![](https://i.imgur.com/cRFWMar.png)
-
-Important: Parameter "id" should be different for each test run in order to present the report correctly
-
-### Reporting
-After tests are done similar message will appear in the IDE:
-For local report use command: allure serve allure-results_YYYY_MM_DD_HH_MM_SS_MS
-
-To generate Allure report, go to folder /target and run 'allure serve allure-results_YYYY_MM_DD_HH_MM_SS_MS' in command prompt.
-
-Example:
-![](https://i.imgur.com/VDaHv38.png)
 
 
 ***
@@ -121,19 +94,33 @@ Run `brew install node` in terminal
 2. Clean - Build - Run for _**both **_projects
 ![](https://i.imgur.com/czEyJM0.png)
 
-### Check device UDID
-1. Run `xcrun instruments -s devices` in terminal - get the UDID of the physical device
-![](https://i.imgur.com/bYihqSz.png)
-
-### Setup properties file
-1. Find ios_phones.properties file in java Mobile Automation project
-2. Replace the UDID your device
-![](https://i.imgur.com/wushkfe.png) 
-3. Change platformVersion to the corresponding device version
-4. Change deviceName to the corresponding device name
-
 ### Rondo-iOS
 1. Make sure Rondo-iOS is installed on the device
 
 ## Run tests
-Choose a test to run from src/test/java/com/leanplum/tests
+1. Choose an android test suite from /suites folder
+2. Modify included tests, if needed
+3. Add more devices, if needed
+4. Running tests on specific environment and application needs specific "Run configurations"
+
+Example:
+-Denvironment="api.leanplum.com" -Dapplication="Rondo QA Automation"
+This will run tests on Rondo QA Automation app on Production environment
+
+### Examples:
+1/ This will run following test classes on one device
+![](https://i.imgur.com/FHDXPCg.png)
+
+2/ This will run different test classes on multiple devices
+![](https://i.imgur.com/cRFWMar.png)
+
+Important: Parameter "id" should be different for each test run in order to present the report correctly
+
+### Reporting
+After tests are done similar message will appear in the IDE:
+For local report use command: allure serve allure-results_YYYY_MM_DD_HH_MM_SS_MS
+
+To generate Allure report, go to folder /target and run 'allure serve allure-results_YYYY_MM_DD_HH_MM_SS_MS' in command prompt.
+
+Example:
+![](https://i.imgur.com/VDaHv38.png)
